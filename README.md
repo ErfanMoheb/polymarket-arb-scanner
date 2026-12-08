@@ -39,10 +39,10 @@ The scanner:
 Python 3.9+ and the standard library only. Nothing to install.
 
 ```bash
-python3 polymarket_arb_scanner.py                              # one scan
-python3 polymarket_arb_scanner.py --loop 120                   # rescan every 2 minutes
-python3 polymarket_arb_scanner.py --paper --loop 120 --out-dir run1   # paper trade, $300 by default
-python3 polymarket_arb_scanner.py --help                       # every option
+python3 src/polymarket_arb_scanner.py                              # one scan
+python3 src/polymarket_arb_scanner.py --loop 120                   # rescan every 2 minutes
+python3 src/polymarket_arb_scanner.py --paper --loop 120 --out-dir run1   # paper trade, $300 by default
+python3 src/polymarket_arb_scanner.py --help                       # every option
 ```
 
 Useful options: `--max-days` (lock-up limit, default 30), `--min-margin`
